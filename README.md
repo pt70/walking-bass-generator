@@ -1,6 +1,6 @@
 # Walking Bass Generator
 
-A zero-dependency Python CLI tool that generates realistic jazz walking bass lines from chord progressions, outputting both readable note names (with octaves) and playable Standard MIDI Files (`.mid`).
+A zero-dependency Python CLI tool that generates realistic jazz/swing walking bass lines from chord progressions, outputting both readable note names (with octaves) and playable Standard MIDI Files (`.mid`).
 
 ## Features
 
