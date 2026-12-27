@@ -17,8 +17,10 @@ A zero-dependency Python CLI tool that generates realistic jazz/swing walking ba
 ```text
 .
 ├── walking.py       # CLI entry point and argument parser
-├── bass_engine.py   # Harmony parser and walking bass line generator
+├── bass_engine.py   # Walking bass line generation logic
+├── harmony.py       # Chord definitions, note mapping, and progression parser
 ├── midi_utils.py    # Pure-Python Standard MIDI File (SMF) writer
+├── LICENSE          # MIT License
 └── README.md
 ```
 
